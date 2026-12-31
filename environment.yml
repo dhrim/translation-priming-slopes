@@ -1,0 +1,27 @@
+name: tps
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - pandas=3.1.1
+  - scikit-learn=1.9.1
+  - matplotlib
+  - jupyter
+  # Builds are fixed because convergence decisions in lme4 can change between builds of these packages.
+  - r-base=4.5.3=hd767689_5
+  - r-lme4=2.0_6=r45h3697838_0
+  - r-matrix=1.7_5=r45h0e4624f_0
+  - r-minqa=1.2.8=r45ha36cffa_2
+  - r-nloptr=2.2.1=r45h4d0e4a9_2
+  - r-rcppeigen=0.3.4.0.2=r45h3704496_1
+  - r-lmertest=3.2_1=r45hc72bb7e_0
+  - r-reformulas=0.4.4=r45hc72bb7e_0
+  - r-bestnormalize=1.9.2=r45hc72bb7e_0
+  - r-data.table=1.18.6.1=r45hbd9402d_0
+  - r-jsonlite=2.0.0=r45h54b55ab_1
+  - libopenblas=0.3.34
+  - openjdk=11
+  - curl
+  - unzip
